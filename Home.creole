@@ -1,0 +1,155 @@
+**1. Problem Definition**
+
+----
+
+* **Need Statement**:
+
+              //PN Toys industry is interested in coming up with their new range of toys with a theme of launch or throw. Company is looking at launching or throwing automatically various items.  //
+
+
+----
+
+
+**1.1) Questions And Answers**
+
+---- 
+                        Table 1.1
+| SI.no | Questions | Answer | Objective/Function/Constraints |
+| 01. | Should the machine be automatic or manual | The machine should be the automatic | Objective |
+| 02. | Machine user should be friendly | Yes | Objective | 
+| 03. | Machine should be portable or fixed | Machine should be portable | Objective |
+| 04. | Cost of the machine | Within 4000rs | Constraints |
+| 05. | What should be the size of the machine | It is 4*3(feet) | Constraints |
+| 06. | On what will it works |  EV | Constraints |
+| 07. | How much ball it contains in the container | Maximum 8 to 10 | Objective |
+| 08. | What type of the indicator wants when balls over in the container | Buzzer/Red light | Function |
+----
+
+* ** {{{Problem Definition 1.1}}}**
+
+----
+
+ "The machine will be semi-automatic table tennis launcher machine. Machine will be used friendly and it should be transportable. The machine should cost up to 4000rs and while launching  the ball the machine will indicate that the ball is coming out. And this machine will work on EV and the height of the machine will be lesser than 4*3(feet). "
+
+----
+
+             
+**1.2) Basic Survey And Requirements **
+
+----
+         Table 1.2
+| SI.no | Observation | Requirements |
+| 01. | Weight of the machine | It should be carried and transportable |
+| 02. | No. of Operations | The machine should work for 10 times |
+| 03. | Cost of the machine | Machine can be prepared by less budget |
+| 04. | No. of balls throughs | The machine should be through 5 Balls per minute |
+
+
+----
+
+
+*  **{{{Problem definition 1.2}}}
+
+----
+
+"Design of the semi-automatic table tennis launcher machine will be transportable and  it is eco-friendly, it will work for 10 times and the machine will cost up to 4000rs and it will throughs 5 balls per minute."
+
+
+----
+
+**1.3) Identifying Clients Objectives **
+
+----
+       Table 1.3
+| SI.no | Objectives |
+| 01. | The machine should be semi-automatic | 
+| 02. | It should be eco-friendly |
+| 03. | The machine should be easily carried and transportable |
+| 04. | The machine should work on EV |
+
+----
+
+* **{{{Problem definition 1.3}}}** 
+
+----
+
+ "The machine should be semi-automatic and it is eco-friendly and also the machine can be carried and transportable and machine has to work on EV."
+
+
+----
+
+**1.4) Identifying Constraints** 
+
+----
+      Table 1.4
+| SI.no | Constraints |
+| 01. | Machine should be less weighted | 
+| 02. | Size of the machine should be 4*3(feet) |
+| 03. |  Cost of the machine should be within 4000rs |
+| 04. | The should work for continuously | 
+| 05. | The machine should be throughs 5 balls per/min |
+| 06. | Maximum weight of machine should be less than 4kg |
+
+----
+
+* **{{{Problem definition 1.4}}}**  
+
+----
+
+"The semi-automated machine will be less weighted and the size of the machine 4*3(feet). The cost of the machine will be 4000rs and it work continuously, machine will throughs the 5 balls per minute ."
+
+
+----
+
+**1.5)  Establishing Functions**
+
+
+----
+
+Table 1.
+
+| SI.no | Functions |
+| 01. | Balls |
+| 02. | Stores the ball in the container |
+| 03. | Ball releasing pipes |
+| 04. | Detecting the ball passing |
+| 05. | Detecting when launching ball |
+| 06. | Speed Variation |
+| 07. | Rotation speed | 
+| 08. | Angle adjuster | 
+
+
+----
+* ** 1.6)Selection sub functions** 
+
+----
+
+|SI.no | Sub Functions | Means 1 | Photo of materials |
+| 01. | Table Tennis ball  | Ping pong ball | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ping%20pong%20ball.jpg|]] | 
+| 02. | Container | Plastic container | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ball%20machine.jpg|]] | 
+| 03. | Detecting ball passing | IR sensor |[[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ball%20machine.jpg|]] | 
+| 04. | Ball releasing into pipe | Cylindrical pipe | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%20(2).jpg|]] | 
+| 05. | Indicating ball launching | LED bulb | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/small-led-light-bulbs-500x500.jpg|]] | 
+| 06. | Speed variation motor | DC motor | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/motor-1.jpg|]] | 
+| 07. | Adjuster | Automatic Angle adjuster | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Angle%20adjuster.jpg|]] |
+ 
+
+----
+
+* **1.7)Concept Design**  
+
+----
+| [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/77777777.jpg|]] |
+
+
+----
+
+
+* **1.8)Mechanisms For this Machine**
+
+----
+Function: The rotation of the crank drives the linear movement the slider.
+
+----
+| SI.no | Mechanisms Name | Mechanisms Description |
+| 01. | Slider Chain Mechanism: "Rotatory Mechanism" | It is a four-link mechanism with three revolute joints and sliding. The rotation of the crank drives the linear movement the slider | 
