@@ -13,7 +13,7 @@
 **1.1) Questions And Answers**
 
 ---- 
-                        Table 1.1
+                        
 | SI.no | Questions | Answer | Objective/Function/Constraints |
 | 01. | Should the machine be automatic or manual | The machine should be the automatic | Objective |
 | 02. | Machine user should be friendly | Yes | Objective | 
